@@ -1,0 +1,13 @@
+@host=http://localhost:9001/api/orders
+
+###
+POST {{host}}/create
+Content-Type: application/json
+Accept: application/json
+
+{
+  "customerId": "customer-01-003",
+  "customerName": "Madhav Ponnana",
+  "customerEmail": "madav.ponnana@gmail.com",
+  "amount": 4500.00
+}
